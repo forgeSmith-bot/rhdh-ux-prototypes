@@ -10,6 +10,7 @@
 - Modified `src/App.tsx` to add "Administration" section with "Software Templates" sidebar item, `/administration/template-management` and detail placeholder routes.
 - Created a lightweight unit test verification script in `src/hooks/useTemplates.test.ts` to ensure core hook logic compiles and validates flawlessly.
 - Created a new integration test file `/workspace/src/hooks/useTemplates.integration.test.ts` to double-check importability and contract validation for the custom hook.
+- Added a new validation test file `src/hooks/useTemplates.validation.test.ts` to check template hook state values and linked it in `src/hooks/runAllTests.ts`.
 
 **Key Context:**
 - Built using PatternFly 6 (`@patternfly/react-core`, `@patternfly/react-table`) and RemixIcons (`@remixicon/react`).
