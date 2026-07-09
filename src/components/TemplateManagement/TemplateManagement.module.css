@@ -1,0 +1,98 @@
+/* TemplateManagement.module.css */
+
+.headerContainer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: var(--pf-t--global--spacer--md);
+  margin-bottom: var(--pf-t--global--spacer--lg);
+}
+
+.title {
+  margin: 0;
+  font-weight: var(--pf-t--global--font--weight--bold);
+}
+
+.controlsPanel {
+  background-color: var(--pf-t--global--background--color--status--neutral--default, var(--pf-t--global--background--color--secondary--default));
+  border: 1px solid var(--pf-t--global--border--color--default);
+  padding: var(--pf-t--global--spacer--md);
+  border-radius: var(--pf-t--global--border--radius--medium);
+  margin-bottom: var(--pf-t--global--spacer--lg);
+  display: flex;
+  align-items: center;
+  gap: var(--pf-t--global--spacer--md);
+  flex-wrap: wrap;
+}
+
+.controlsLabel {
+  font-weight: var(--pf-t--global--font--weight--bold);
+  font-size: var(--pf-t--global--font--size--sm);
+}
+
+/* Two-column empty state styling with responsive design */
+.emptyStateContainer {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--pf-t--global--spacer--2xl);
+  padding: var(--pf-t--global--spacer--xl);
+  background-color: var(--pf-t--global--background--color--secondary--default);
+  border: 1px solid var(--pf-t--global--border--color--default);
+  border-radius: var(--pf-t--global--border--radius--medium);
+}
+
+.emptyStateLeft {
+  flex: 1 1 50%;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  text-align: left;
+}
+
+.emptyStateRight {
+  flex: 1 1 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-width: 250px;
+}
+
+.illustration {
+  max-width: 100%;
+  height: auto;
+  max-height: 300px;
+}
+
+.templateLink {
+  color: var(--pf-t--global--text--color--link, #0066cc);
+  text-decoration: none;
+  font-weight: var(--pf-t--global--font--weight--medium);
+}
+
+.templateLink:hover {
+  text-decoration: underline;
+}
+
+.actionsCell {
+  text-align: right;
+}
+
+/* Responsive adjustment for the two-column empty state */
+@media (max-width: 768px) {
+  .emptyStateContainer {
+    flex-direction: column-reverse;
+  }
+  
+  .emptyStateLeft {
+    flex: 1 1 auto;
+    align-items: center;
+    text-align: center;
+  }
+
+  .emptyStateRight {
+    flex: 1 1 auto;
+  }
+}
