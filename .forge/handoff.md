@@ -9,6 +9,7 @@
 - Built the main page component `src/components/Administration/TemplateManagement/TemplateManagementPage.tsx` using PatternFly 6 layout, tables, search input, actions dropdown (kebab), skeleton loaders, and a premium illustrated empty state.
 - Modified `src/App.tsx` to add "Administration" section with "Software Templates" sidebar item, `/administration/template-management` and detail placeholder routes.
 - Created a lightweight unit test verification script in `src/hooks/useTemplates.test.ts` to ensure core hook logic compiles and validates flawlessly.
+- Created a new integration test file `/workspace/src/hooks/useTemplates.integration.test.ts` to double-check importability and contract validation for the custom hook.
 
 **Key Context:**
 - Built using PatternFly 6 (`@patternfly/react-core`, `@patternfly/react-table`) and RemixIcons (`@remixicon/react`).
